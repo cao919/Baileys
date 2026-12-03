@@ -2,6 +2,8 @@
 
 本文档面向 Windows Server 2012 R2 生产机，目标是把 Node 后端跑起来，并通过 IIS 反向代理对外提供控制台。文中路径以生产实例 `D:\iis\aiwhatsappmg` 为准；脚本本身使用 `%~dp0` / `$PSScriptRoot` 自定位，放在哪个目录就操作哪个目录。
 
+本次文档与脚本变更的原因、前后差异、影响范围及待确认事项见 [`CHANGES.md`](CHANGES.md)。
+
 ## 1. 架构与端口
 
 ```

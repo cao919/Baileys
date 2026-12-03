@@ -62,7 +62,7 @@ COZE_PROJECT_ENV=PROD PORT=5000 pnpm run start
 
 ## IIS 部署（当前实例）
 
-> **完整生产部署文档见 [`deploy/README.md`](deploy/README.md)**，包含环境要求、依赖安装、配置说明、部署流程、验证方法与常见问题处理。以下为快速概览。
+> **完整生产部署文档见 [`deploy/README.md`](deploy/README.md)**，包含环境要求、依赖安装、配置说明、部署流程、验证方法与常见问题处理。本次变更的原因、前后差异与待确认事项见 [`deploy/CHANGES.md`](deploy/CHANGES.md)。以下为快速概览。
 
 ### 架构
 
